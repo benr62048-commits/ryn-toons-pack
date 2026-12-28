@@ -6,6 +6,8 @@ Make funny 3D cartoon stories with Claude. You type one sentence, give your voic
 
 **[Download the pack (ZIP, 15 MB)](https://github.com/benr62048-commits/ryn-toons-pack/raw/main/ryn-toons-cartoon-pack.zip)**
 
+**Do you like it?** Please [subscribe to RYN Toons](https://www.youtube.com/@Ryntoons1?sub_confirmation=1) and like a video. It helps me make more.
+
 ## How to start
 1. Download the ZIP.
 2. Open Claude Code, start a new session and put the ZIP into the chat.
