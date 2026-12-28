@@ -1,0 +1,31 @@
+RYN TOONS CARTOON PACK: WHAT YOU MAY DO WITH IT
+Copyright (c) 2026 RYN Toons
+
+The pack is free. You don't have to pay anything.
+
+YOU MAY
+- use the pack on all your own computers and for all your own channels
+- make as many videos as you like, post them everywhere and earn money with them
+- make videos for your customers and give them the finished videos
+- change the characters, the worlds, the sounds and the tools for your own videos
+
+YOU MAY NOT
+- sell or rent the pack or parts of it
+- upload it again somewhere else. Send people to the RYN Toons page instead, so they always get the newest one
+- sell the characters, or put them into another pack, template or app
+- say that the pack, or the channel "RYN Toons", is yours
+
+PARTS WITH THEIR OWN FREE LICENCE
+Some parts come with a free licence of their own. For these parts the free licence counts, not the rules above:
+- skills/ryn-cartoon/kit/worlds/   the scripts that build the 3D worlds: GNU General Public License, version 3 or later (LICENSE.txt in that folder)
+- skills/ryn-cartoon/kit/worlds/light/   the light files: CC0 1.0, no rules at all
+- skills/ryn-cartoon/kit/fonts/ and skills/ryn-thumbnail/fonts/   the letters: SIL Open Font License 1.1 (licences/OFL-Inter.txt, licences/OFL-BebasNeue.txt)
+- skills/cartoon-short-kit/   the whole folder: MIT License (LICENSE.txt in that folder). It was made by @caesarscales, not by us, and is free
+More about them: licences/THIRD-PARTY.txt
+Your finished videos are not touched by these licences. They are yours.
+
+NO PROMISES
+The pack is given as it is. We tested it with care, but we cannot promise that it works on every computer, and we do not
+promise any number of views, followers or money. As far as the law allows, we are not responsible for damage that comes
+from using the pack. You are responsible for your stories, your voice and what you post. Rights that the law in your
+country gives you stay as they are.
